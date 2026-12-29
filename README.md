@@ -1,12 +1,25 @@
-# React + Vite
+# Kaira
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive fashion store front end, built with React and Tailwind CSS.
 
-Currently, two official plugins are available:
+**Live demo:** https://ahmed-osama99.github.io/kaira-ecommerce/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+- Product search and category pages
+- Wishlist and cart, saved in the browser
+- Cart quantities and total
+- Responsive layout with a mobile menu
 
-[Live site](https://ahmed-osama99.github.io/kaira-ecommerce/)
+This is a demo: login is simulated and there is no checkout.
+
+## Built with
+
+React 19, React Router 7, Tailwind CSS 4, Vite, deployed with GitHub Actions.
+
+## Run it locally
+
+```bash
+npm install
+npm run dev
+```

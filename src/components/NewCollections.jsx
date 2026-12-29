@@ -10,9 +10,7 @@ const NewCollections = () => {
             New Collections
           </h2>
           <p className="text-gray-500 max-w-2xl mx-auto">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
-            eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
-            ad minim veniam, quis nostrud exercitation ullamco laboris.
+            Everyday clothing and accessories for men, women and kids.
           </p>
         </div>
 

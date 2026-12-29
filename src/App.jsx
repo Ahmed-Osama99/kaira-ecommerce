@@ -8,6 +8,8 @@ import Shop from "./pages/Shop";
 import Wishlist from "./pages/Wishlist";
 import Cart from "./pages/Cart";
 import CategoryPage from "./pages/CategoryPage";
+import Profile from "./pages/Profile";
+import NotFound from "./pages/NotFound";
 
 function App() {
   return (
@@ -20,10 +22,10 @@ function App() {
               <Route path="/" element={<Home />} />
               <Route path="/shop" element={<Shop />} />
               <Route path="/shop/:categoryName" element={<CategoryPage />} />
-              <Route path="/contact" element={<div>Contact</div>} />
               <Route path="/wishlist" element={<Wishlist />} />
               <Route path="/cart" element={<Cart />} />
-              <Route path="/profile" element={<div>Profile Page</div>} />
+              <Route path="/profile" element={<Profile />} />
+              <Route path="*" element={<NotFound />} />
             </Routes>
           </CartProvider>
         </WishlistProvider>
