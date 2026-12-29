@@ -54,7 +54,7 @@ const ProductCard = ({ product }) => {
         </p>
         <div className="flex items-center justify-between mt-auto">
           <span className="text-lg font-semibold text-(--primary-black)">
-            ${product.price}
+            ${product.price.toFixed(2)}
           </span>
           <button
             onClick={() => handleAddToCart()}

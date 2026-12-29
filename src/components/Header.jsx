@@ -3,6 +3,7 @@ import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import SearchedProducts from "./SearchedProducts";
 import { useAuth } from "../context/AuthContext";
+import { useCart } from "../context/CartContext";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
   faBars,
@@ -22,6 +23,8 @@ const Header = () => {
   const [openModal, setOpenModal] = useState(null); // Unified state for modals: 'sidebar', 'search', 'login', or null
   const location = useLocation();
   const { user, login } = useAuth();
+  const { cart } = useCart();
+  const cartCount = cart.reduce((sum, item) => sum + (item.quantity || 1), 0);
 
   const isActive = (path) => location.pathname === path;
 
@@ -102,10 +105,17 @@ const Header = () => {
             <Link
               to="/cart"
               className="flex items-center text-[var(--primary-black)] hover:text-gray-600"
-              aria-label="Go to cart"
+              aria-label={`Go to cart, ${cartCount} items`}
             >
-              <FontAwesomeIcon icon={faShoppingCart} className="text-lg" />
-              <span className="hidden lg:block ml-2 font-medium text-sm uppercase">
+              <span className="relative">
+                <FontAwesomeIcon icon={faShoppingCart} className="text-lg" />
+                {cartCount > 0 && (
+                  <span className="absolute -top-2 -right-2 flex h-4 min-w-4 items-center justify-center rounded-full bg-[var(--primary-black)] px-1 text-[10px] font-medium text-white">
+                    {cartCount}
+                  </span>
+                )}
+              </span>
+              <span className="hidden lg:block ml-3 font-medium text-sm uppercase">
                 Cart
               </span>
             </Link>

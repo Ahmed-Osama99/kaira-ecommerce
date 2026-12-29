@@ -24,6 +24,7 @@ function SearchedProducts({ isOpen, onClose }) {
 
   return (
     <div
+      inert={!isOpen}
       className={`fixed inset-0 z-50 flex flex-col bg-[var(--primary-offwhite)]/90 backdrop-blur-sm transition-transform duration-500 ease-in-out ${
         isOpen ? "translate-y-0" : "translate-y-full"
       }`}

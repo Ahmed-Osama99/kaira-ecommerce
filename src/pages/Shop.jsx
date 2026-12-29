@@ -14,7 +14,7 @@ const Shop = memo(({ props }) => {
             All Our Products
           </h2>
           <p className="text-gray-500 max-w-2xl mx-auto">
-            Check out our most products
+            Clothing and accessories for the whole family
           </p>
         </div>
 
